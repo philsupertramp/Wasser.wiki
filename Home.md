@@ -11,5 +11,6 @@
 * GPIO on Raspi only digital (read / write)
 
 # Tasks 
-* order test sensors
+* order test sensors ?
+* digitize sketch 
 

@@ -25,3 +25,4 @@
 
 # Potential parts
 * Pump https://www.amazon.de/gp/product/B07L89V1N6/ref=crt_ewc_img_huc_1?ie=UTF8&psc=1&smid=A2HAOQPNQ6T9Y5
+* https://www.amazon.de/-/en/Seaflo-4-3-water-system-pump/dp/B01MTNBHPT/ref=sr_1_11?dchild=1&keywords=wasserpumpe+12%C2%A0v&qid=1605473744&sr=8-11

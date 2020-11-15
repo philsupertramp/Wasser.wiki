@@ -14,8 +14,11 @@
     * Power supply: Voltage, Power, shared supply with Raspi?
 
 # Tasks 
-* order test sensors ?
+* Test ultrasound sensor
 * digitize sketch 
+* Research seperate / common power supply for Raspi & water pump
+* Research possible pumps (see potential parts) 
+* Test ability of servo for **distributor**
 
 # Resources 
 * https://pinout.xyz/pinout/pin2_5v_power

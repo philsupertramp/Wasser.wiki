@@ -20,3 +20,5 @@
 # Resources 
 * https://pinout.xyz/pinout/pin2_5v_power
 
+# Potential parts
+* Pump https://www.amazon.de/gp/product/B07L89V1N6/ref=crt_ewc_img_huc_1?ie=UTF8&psc=1&smid=A2HAOQPNQ6T9Y5
